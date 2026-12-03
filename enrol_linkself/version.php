@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'enrol_linkself';
-$plugin->version = 2026111100;
+$plugin->version = 2026120300;
 // Deliberately low (Moodle 5.0 build as far as I remember it): raise it once the exact 5.2 build number is checked.
 $plugin->requires = 2025041400;
 $plugin->maturity = MATURITY_ALPHA;
-$plugin->release = '0.1.0';
+$plugin->release = '0.1.1';

@@ -31,6 +31,10 @@ Alpha-Skelett für Moodle 5.2, noch gegen keine Moodle-Instanz getestet. Install
   `enrol_linkself_handout`. Neuer Link ersetzt das PDF, Löschen der Instanz löscht die Aktivität. Nach einem Restore
   ersetzt ein Observer auf `course_restored` das PDF mit dem neuen Token oder löscht die Aktivität, wenn der Kurs keine
   Linkinstanz hat. Das alte Token steckt trotzdem in der Sicherungsdatei (.mbz).
+- Der Link im PDF bricht um. Eine Link-Annotation über allen Zeilen macht ihn klickbar, Rechtsklick „Link kopieren“
+  liefert die vollständige URL in jedem Viewer. Zusätzlich trägt der Text /ActualText (Acrobat kopiert die markierten
+  Zeilen damit ohne Umbruch, macOS Vorschau ignoriert es). Weil das PDF als Datei gespeichert wird, erzeugt der
+  Upgrade-Schritt 2026120300 alle vorhandenen Handouts neu.
 - Die Meta-IGM-Schriften liegen in `fonts/` und werden als Teilmenge ins PDF eingebettet. Sie sind lizenzpflichtig,
   das Plugin darf deshalb nur intern weitergegeben werden.
 - Verfügbarkeitsprüfung: Instanz aktiv, offen, Zeitfenster, bereits eingeschrieben, Teilnehmendenlimit,
